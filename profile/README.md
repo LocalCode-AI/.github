@@ -33,7 +33,7 @@ Point it at Ollama or LM Studio, open a project and say what you want. LocalCode
 
 **Terminal or desktop.** A focused terminal app today. A native desktop app for Windows, macOS and Linux is on the way.
 
-Install it with `npm install -g localcode-agent`, then run `localcode` in any project folder.
+Install the CLI with `npm install -g https://github.com/LocalCode-AI/LocalCode/releases/latest/download/localcode-agent.tgz`, then run `localcode` in any project folder.
 
 ---
 
