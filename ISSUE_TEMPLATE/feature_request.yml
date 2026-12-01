@@ -1,0 +1,40 @@
+name: Feature request
+description: An idea for something LocalCode should do.
+labels: ["type:feature"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for the idea. The problem behind it is the most useful part, so start there.
+  - type: dropdown
+    id: product
+    attributes:
+      label: For which part?
+      options:
+        - LocalCode in the terminal
+        - LocalCode Desktop
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would it solve?
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Other ways you thought of
+  - type: checkboxes
+    id: local
+    attributes:
+      label: Local first
+      options:
+        - label: The idea works without sending code or prompts to anyone but the model server the user chose.

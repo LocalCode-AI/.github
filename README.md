@@ -1,40 +1,15 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/LocalCode-AI/LocalCode/main/docs/media/logo.svg" width="84" alt="LocalCode">
-</p>
+# LocalCode-AI/.github
 
-<h1 align="center">Your code stays on your machine.<br>So does your agent.</h1>
+Shared files for every repository of the [LocalCode-AI](https://github.com/LocalCode-AI) organization.
 
-<p align="center">
-  LocalCode is an AI coding agent that runs on models you host yourself.<br>
-  No cloud, no account, no API key, no telemetry.
-</p>
+| File | What GitHub does with it |
+|---|---|
+| [`profile/README.md`](profile/README.md) | The organization's profile page |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Linked when someone opens an issue or a pull request |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | The code of conduct of every repository |
+| [`SECURITY.md`](SECURITY.md) | The security policy, shown in each repository's Security tab |
+| [`SUPPORT.md`](SUPPORT.md) | Where to get help, linked from new issues |
+| [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE) | The forms for bug reports and ideas |
+| [`PULL_REQUEST_TEMPLATE.md`](PULL_REQUEST_TEMPLATE.md) | The checklist in every new pull request |
 
-<p align="center">
-  <a href="https://github.com/LocalCode-AI/LocalCode"><b>Get LocalCode</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/LocalCode-AI/LocalCode#readme">Read the docs</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/LocalCode-AI/LocalCode/issues">Report an issue</a>
-</p>
-
----
-
-Point it at Ollama or LM Studio, open a project and say what you want. LocalCode reads your code, edits files, runs your tests and shows you every change before it happens. Nothing is uploaded, ever.
-
-**Private by design.** Your repo, your model, your hardware. There is no server in between.
-
-**You stay in charge.** Every edit and every command asks first, with a diff. One command undoes the last task.
-
-**Built for real work.** Build, plan and debug modes, LSP diagnostics, git, tests and web search.
-
-**Teach it your way.** Project rules in `LOCALCODE.md`, reusable skills and plugins.
-
-**Agents that talk.** LocalCode sessions on one machine can ask each other for help, and other agents can join in. Coming soon.
-
-**Terminal or desktop.** A focused terminal app today. A native desktop app for Windows, macOS and Linux is on the way.
-
-Install the CLI with `npm install -g https://github.com/LocalCode-AI/LocalCode/releases/latest/download/localcode-agent.tgz`, then run `localcode` in any project folder.
-
----
-
-<p align="center"><sub>Built in the open. Stars, issues and pull requests are welcome.</sub></p>
+A repository that has its own version of one of these files uses its own. Everything here applies to the rest.

@@ -1,0 +1,76 @@
+name: Bug report
+description: Something does not work as it should.
+labels: ["type:bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please check that nobody reported it already, and remove anything private (paths, names, keys) from what you paste.
+        Security problems go to the security policy instead, never into a public issue.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Where does it happen?
+      options:
+        - LocalCode in the terminal
+        - LocalCode Desktop
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "`localcode --version`, or Settings > Desktop > About in the desktop app."
+      placeholder: "0.13.0 / Desktop 0.3.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: dropdown
+    id: server
+    attributes:
+      label: Model server
+      options:
+        - Ollama
+        - LM Studio
+        - OpenAI compatible (llama.cpp, vLLM, Jan, LocalAI, ...)
+        - Not about the model
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      placeholder: "qwen3-coder:30b"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a project chat in ...
+        2. Ask ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output or logs
+      description: The output of `/doctor`, an error message, or the agent log from the desktop app. Remove anything private first.
+      render: shell

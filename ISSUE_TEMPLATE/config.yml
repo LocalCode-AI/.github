@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/LocalCode-AI/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately, never in a public issue.
+  - name: Read the docs
+    url: https://github.com/LocalCode-AI/LocalCode#readme
+    about: Install, models, settings, skills, agents and the desktop app.
